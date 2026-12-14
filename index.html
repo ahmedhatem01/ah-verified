@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Hatem — 14 Verified International Credentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Noto+Kufi+Arabic:wght@600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #06070A;
+      --surface: rgba(255, 255, 255, 0.045);
+      --surface-hover: rgba(255, 255, 255, 0.09);
+      --border: rgba(255, 255, 255, 0.10);
+      --border-hover: rgba(255, 255, 255, 0.24);
+      --text: #F5F6FA;
+      --muted: #9CA3AF;
+      --accent: #E8B968;
+      --glow: rgba(232, 185, 104, 0.15);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      min-height: 100%;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Noto Sans Arabic', 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background-image:
+        radial-gradient(680px circle at 50% -10%, var(--glow), transparent 70%),
+        radial-gradient(480px circle at 85% 95%, rgba(255, 255, 255, 0.025), transparent 65%);
+      transition: background-image 0.35s ease;
+      padding: 32px 18px 56px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .view {
+      animation: fadeSlide 0.24s ease both;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .kicker {
+      display: inline-block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: 'Noto Kufi Arabic', 'Noto Sans Arabic', sans-serif;
+      font-size: 25px;
+      font-weight: 700;
+      line-height: 1.38;
+      margin-bottom: 8px;
+      color: #FFFFFF;
+    }
+
+    .subtitle {
+      font-family: 'DM Sans', 'Noto Sans Arabic', sans-serif;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* Top Back Navigation */
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      font-family: 'Noto Sans Arabic', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, border-color 0.18s ease;
+    }
+
+    .back-btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .count-chip {
+      font-family: 'Noto Sans Arabic', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* Home Category Cards */
+    .cat-card {
+      width: 100%;
+      text-align: right;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 18px;
+      cursor: pointer;
+      color: var(--text);
+      transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .cat-card:hover, .cat-card:active {
+      background: var(--surface-hover);
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .cat-main {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .cat-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cat-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .cat-title {
+      font-family: 'Noto Kufi Arabic', 'Noto Sans Arabic', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.35;
+    }
+
+    .cat-brands {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12.5px;
+      color: var(--muted);
+      direction: ltr;
+      text-align: right;
+    }
+
+    .cat-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .cat-count {
+      font-size: 12px;
+      font-weight: 600;
+      color: #D1D5DB;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 5px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .chevron {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      color: #FFFFFF;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .cat-card:hover .chevron {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    /* Individual Certificate Button Cards */
+    .btn-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .btn-card:hover, .btn-card:active {
+      background: var(--surface-hover);
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    .btn-info {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      text-align: left;
+      direction: ltr;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .issuer {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .cert-name {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: #FFFFFF;
+    }
+
+    .arrow-box {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #FFFFFF;
+      font-size: 16px;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .btn-card:hover .arrow-box {
+      background: var(--accent);
+      color: #06070A;
+      border-color: transparent;
+    }
+
+    .all-group {
+      margin-bottom: 24px;
+    }
+
+    .all-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      padding: 0 4px;
+    }
+
+    .all-group-title {
+      font-family: 'Noto Kufi Arabic', 'Noto Sans Arabic', sans-serif;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .all-group-sub {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11.5px;
+      color: var(--muted);
+      direction: ltr;
+    }
+
+    .footer-nav {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      text-align: center;
+    }
+
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-family: 'Noto Sans Arabic', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 10px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, border-color 0.18s ease;
+    }
+
+    .pill-btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .brand-foot {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      color: var(--muted);
+      direction: ltr;
+    }
+
+    .brand-foot a {
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    }
+  </style>
+</head>
+<body>
+  <main class="app" id="app"></main>
+
+  <script>
+    const CREDENTIALS = [
+      {
+        id: "editing",
+        titleAr: "المونتاج والتسويق الإبداعي",
+        subtitle: "Blackmagic Design · Google · LinkedIn",
+        countLabel: "3 اعتمادات",
+        accent: "#E8B968",
+        glow: "rgba(232, 185, 104, 0.17)",
+        items: [
+          {
+            issuer: "Blackmagic Design",
+            title: "The Editor's Guide to DaVinci Resolve 20",
+            url: "https://blackmagic.onlinetests.app/Assess.aspx?guid=D44DB30F455344B99ACA51C67574575F&a=C1"
+          },
+          {
+            issuer: "Google Skillshop",
+            title: "AI-Powered Shopping Ads Certification",
+            url: "https://skillshop.credential.net/6d968ce2-c705-4008-88a8-5a6bf695c439"
+          },
+          {
+            issuer: "LinkedIn Marketing Academy",
+            title: "LinkedIn Content & Creative Design",
+            url: "https://training.marketing.linkedin.com/verify/swsyumwnb3fh"
+          }
+        ]
+      },
+      {
+        id: "ai",
+        titleAr: "الذكاء الاصطناعي والبيانات",
+        subtitle: "OpenAI & Claude · Databricks",
+        countLabel: "5 اعتمادات",
+        accent: "#7DD3FC",
+        glow: "rgba(125, 211, 252, 0.17)",
+        items: [
+          {
+            issuer: "OpenAI Academy",
+            title: "Agents and Workflows",
+            url: "https://oaiacademy.credential.net/40a81b76-e24d-40cc-b288-5e09a615cfe5"
+          },
+          {
+            issuer: "OpenAI Academy",
+            title: "Applied AI Foundations",
+            url: "https://oaiacademy.credential.net/dc9177f5-0eaa-452e-85b8-6ec6b14817b5"
+          },
+          {
+            issuer: "Anthropic — Claude Academy",
+            title: "Claude Code 101",
+            url: "https://academy.claude.com/verify/95259b728dfd5ff21d3519d808f0ec67"
+          },
+          {
+            issuer: "Anthropic — Claude Academy",
+            title: "AI Fluency",
+            url: "https://academy.claude.com/verify/f94a5e2942c174dbbcc9de22e4d892e4"
+          },
+          {
+            issuer: "Databricks Academy",
+            title: "Generative AI Fundamentals",
+            url: "https://credentials.databricks.com/1dd4a554-cda1-4c0e-9391-7fc2cae80028"
+          }
+        ]
+      },
+      {
+        id: "cloud",
+        titleAr: "التفكير التصميمي والسحابة",
+        subtitle: "AWS & IBM — Verified on Credly",
+        countLabel: "5 اعتمادات",
+        accent: "#A78BFA",
+        glow: "rgba(167, 139, 250, 0.17)",
+        extraLink: {
+          label: "فتح ملف Credly المجمّع (AWS & IBM) ↗",
+          url: "https://www.credly.com/users/ahmed-hatem-masad-mohamed/badges/credly"
+        },
+        items: [
+          {
+            issuer: "AWS",
+            title: "AI-Powered Video Advertising & Operations",
+            url: "https://www.credly.com/badges/8cb5ed43-eb2b-4b71-b549-b12c5fd05ede/public_url"
+          },
+          {
+            issuer: "AWS",
+            title: "Media & Entertainment: D2C & Broadcast Foundations",
+            url: "https://www.credly.com/badges/c76b5f23-7731-4498-88cd-f5b0d3494439/public_url"
+          },
+          {
+            issuer: "IBM",
+            title: "Enterprise Design Thinking Practitioner",
+            url: "https://www.credly.com/badges/ab45ee3c-d6a4-4051-a5f8-0212540d1d5c/public_url"
+          },
+          {
+            issuer: "IBM",
+            title: "Team Essentials for Designing AI Solutions",
+            url: "https://www.credly.com/badges/91e4d7bc-ecf3-41b5-a244-6c7ba8476dd6/public_url"
+          },
+          {
+            issuer: "IBM",
+            title: "AI Fundamentals: Foundations for Understanding AI",
+            url: "https://www.credly.com/badges/ba1fcd94-2bd5-47fe-9b05-0958798d8230/public_url"
+          }
+        ]
+      },
+      {
+        id: "productivity",
+        titleAr: "إدارة الشغل والإنتاجية",
+        subtitle: "ClickUp University",
+        countLabel: "اعتماد واحد",
+        accent: "#F472B6",
+        glow: "rgba(244, 114, 182, 0.17)",
+        items: [
+          {
+            issuer: "ClickUp University",
+            title: "ClickUp AI: Knowledge Certification",
+            url: "https://verify.skilljar.com/c/o4xyo962c48c"
+          }
+        ]
+      }
+    ];
+
+    const app = document.getElementById("app");
+    const root = document.documentElement;
+
+    function setTheme(accent, glow) {
+      root.style.setProperty("--accent", accent);
+      root.style.setProperty("--glow", glow);
+    }
+
+    function navigate(hash) {
+      if (hash) {
+        window.location.hash = hash;
+      } else {
+        history.pushState("", document.title, window.location.pathname + window.location.search);
+        render();
+      }
+    }
+
+    function certCardHTML(item) {
+      return `
+        <a class="btn-card" href="${item.url}" target="_blank" rel="noopener noreferrer">
+          <div class="arrow-box" aria-hidden="true">↗</div>
+          <div class="btn-info">
+            <span class="issuer">${item.issuer}</span>
+            <span class="cert-name">${item.title}</span>
+          </div>
+        </a>
+      `;
+    }
+
+    function renderHome() {
+      setTheme("#E8B968", "rgba(232, 185, 104, 0.15)");
+      const cards = CREDENTIALS.map(g => `
+        <button class="cat-card" type="button" data-go="${g.id}">
+          <div class="cat-main">
+            <div class="cat-top">
+              <span class="cat-dot" style="background:${g.accent}"></span>
+              <span class="cat-title">${g.titleAr}</span>
+            </div>
+            <div class="cat-brands">${g.subtitle}</div>
+          </div>
+          <div class="cat-right">
+            <span class="cat-count">${g.countLabel}</span>
+            <span class="chevron" aria-hidden="true">‹</span>
+          </div>
+        </button>
+      `).join("");
+
+      app.innerHTML = `
+        <div class="view">
+          <header class="header">
+            <div class="kicker">Ahmed Hatem · Verified Credentials</div>
+            <h1>14 اعتماد دولي موثّق</h1>
+            <p class="subtitle">اختار القسم عشان تفتح روابط التحقق المباشرة لكل شهادة</p>
+          </header>
+
+          <section class="stack" aria-label="الأقسام">
+            ${cards}
+          </section>
+
+          <footer class="footer-nav">
+            <button class="pill-btn" type="button" data-go="all">عرض كل الـ 14 اعتماد في صفحة واحدة</button>
+            <p class="brand-foot"><a href="https://www.ahmedhatem.world" target="_blank" rel="noopener noreferrer">ahmedhatem.world</a></p>
+          </footer>
+        </div>
+      `;
+      bindEvents();
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+
+    function renderGroup(group) {
+      setTheme(group.accent, group.glow);
+      const cards = group.items.map(certCardHTML).join("");
+      const extraBtn = group.extraLink
+        ? `<a class="pill-btn" href="${group.extraLink.url}" target="_blank" rel="noopener noreferrer">${group.extraLink.label}</a>`
+        : "";
+
+      app.innerHTML = `
+        <div class="view">
+          <div class="top-bar">
+            <button class="back-btn" type="button" data-go="">→ كل الأقسام</button>
+            <span class="count-chip">${group.countLabel}</span>
+          </div>
+
+          <header class="header">
+            <div class="kicker">Ahmed Hatem · Verified Credentials</div>
+            <h1>${group.titleAr}</h1>
+            <p class="subtitle">${group.subtitle}</p>
+          </header>
+
+          <section class="stack" aria-label="${group.titleAr}">
+            ${cards}
+          </section>
+
+          <footer class="footer-nav">
+            ${extraBtn}
+            <button class="pill-btn" type="button" data-go="all">عرض كل الـ 14 اعتماد</button>
+            <p class="brand-foot"><a href="https://www.ahmedhatem.world" target="_blank" rel="noopener noreferrer">ahmedhatem.world</a></p>
+          </footer>
+        </div>
+      `;
+      bindEvents();
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+
+    function renderAll() {
+      setTheme("#E8B968", "rgba(232, 185, 104, 0.14)");
+      const sections = CREDENTIALS.map(g => `
+        <section class="all-group">
+          <div class="all-group-head">
+            <h2 class="all-group-title">${g.titleAr}</h2>
+            <span class="all-group-sub">${g.subtitle}</span>
+          </div>
+          <div class="stack">
+            ${g.items.map(certCardHTML).join("")}
+          </div>
+        </section>
+      `).join("");
+
+      app.innerHTML = `
+        <div class="view">
+          <div class="top-bar">
+            <button class="back-btn" type="button" data-go="">→ الرجوع للأقسام</button>
+            <span class="count-chip">14 اعتماد</span>
+          </div>
+
+          <header class="header">
+            <div class="kicker">Ahmed Hatem · All Credentials</div>
+            <h1>كل الاعتمادات الدولية</h1>
+            <p class="subtitle">اضغط على أي شهادة للتحقق المباشر من الجهة المانحة</p>
+          </header>
+
+          ${sections}
+
+          <footer class="footer-nav">
+            <a class="pill-btn" href="https://www.credly.com/users/ahmed-hatem-masad-mohamed/badges/credly" target="_blank" rel="noopener noreferrer">ملف Credly الرسمي (AWS &amp; IBM) ↗</a>
+            <p class="brand-foot"><a href="https://www.ahmedhatem.world" target="_blank" rel="noopener noreferrer">ahmedhatem.world</a></p>
+          </footer>
+        </div>
+      `;
+      bindEvents();
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+
+    function bindEvents() {
+      app.querySelectorAll("[data-go]").forEach(el => {
+        el.addEventListener("click", () => {
+          const target = el.getAttribute("data-go");
+          navigate(target);
+        });
+      });
+    }
+
+    function render() {
+      const hash = window.location.hash.replace(/^#\/?/, "").trim();
+      if (hash === "all") {
+        renderAll();
+        return;
+      }
+      const match = CREDENTIALS.find(g => g.id === hash);
+      if (match) {
+        renderGroup(match);
+      } else {
+        renderHome();
+      }
+    }
+
+    window.addEventListener("hashchange", render);
+    render();
+  </script>
+</body>
+</html>
